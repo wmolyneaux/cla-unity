@@ -1,0 +1,28 @@
+{
+  "name": "com.cla-unity",
+  "version": "0.1.0",
+  "displayName": "cla-unity",
+  "description": "HTTP bridge that lets external tools (AI agents, scripts, CI) drive the running Unity Editor over localhost. Trigger menu items, invoke static methods, read the Console, refresh assets, save scenes, enter/exit playmode — all via curl. Originally built to give Claude Code (and any AI coding agent) the ability to drive the Editor it can't touch directly.",
+  "unity": "2021.3",
+  "license": "MIT",
+  "author": {
+    "name": "wmolyneaux",
+    "url": "https://github.com/wmolyneaux/cla-unity"
+  },
+  "keywords": [
+    "editor",
+    "automation",
+    "ai",
+    "agent",
+    "claude",
+    "claude-code",
+    "cursor",
+    "cline",
+    "mcp",
+    "rpc",
+    "http",
+    "bridge",
+    "tooling"
+  ],
+  "category": "Editor"
+}
